@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Texas written test practice</title>
+<meta name="claude:search" content="A practice quiz for the Texas Class C driver license knowledge test, with 242 multiple-choice questions written from the Texas Driver Handbook (DL-7). Take a 30-question mock test scored at the 70% pass mark, study one chapter at a time, retry the questions you missed, and review the key numbers. Styled like a yellow road sign, with sign-shape drawings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#111111);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#555,#aaa);
+--yel:#ffc72c;--yelink:#111;--line:light-dark(#e3e3e3,#2c2c2c);--card:light-dark(#fff,#1a1a1a);
+--soft:light-dark(#f5f5f2,#1c1c1c);--red:#c8102e;--ok:light-dark(#0b6e3a,#4fd18b);--okbg:light-dark(#e6f5ec,#10291b);--badbg:light-dark(#fbe7ea,#2e1217)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--yel);color:var(--yelink)}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+h1{font-weight:900;font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 12px}
+header p{margin:0;max-width:60ch;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stat{border:3px solid #111;border-radius:10px;padding:12px 14px;background:#ffd85e}
+.stat b{display:block;font-size:clamp(26px,3.6vw,38px);font-weight:900;line-height:1}
+.stat span{font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav button{font:inherit;font-weight:800;font-size:16px;min-height:44px;padding:8px 16px;border-radius:999px;border:3px solid #111;background:transparent;color:#111;cursor:pointer}
+nav button[aria-pressed=true]{background:#111;color:var(--yel)}
+button:focus-visible,select:focus-visible{outline:3px solid #1f6feb;outline-offset:2px}
+main .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:860px){header .wrap,main .wrap{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,32px)}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--mute);font-size:14px;margin-bottom:10px}
+.prog{height:8px;background:var(--soft);border-radius:99px;overflow:hidden;margin-bottom:22px}
+.prog i{display:block;height:100%;background:var(--yel);border-right:2px solid #111}
+.q{font-size:clamp(20px,2.4vw,26px);font-weight:800;line-height:1.25;margin:0 0 18px}
+.sign{display:flex;justify-content:center;margin:0 0 18px}
+.sign svg{width:140px;height:140px}
+.opts{display:grid;gap:10px}
+.opt{font:inherit;font-size:17px;text-align:left;min-height:52px;padding:12px 14px 12px 52px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;position:relative}
+.opt::before{content:attr(data-k);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:14px}
+.opt:hover:not([disabled]){border-color:var(--ink)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--red);background:var(--badbg)}
+.opt[disabled]{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:10px;background:var(--soft);display:none}
+.fb.show{display:block}
+.fb strong{display:block;font-size:17px;margin-bottom:4px}
+.fb small{display:block;color:var(--mute);margin-top:6px;font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center}
+.btn{font:inherit;font-weight:800;font-size:16px;min-height:48px;padding:10px 22px;border-radius:10px;border:3px solid #111;background:var(--yel);color:#111;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn[hidden]{display:none}
+aside h2,section h2{font-size:22px;font-weight:900;margin:0 0 12px;line-height:1.15}
+.ch{display:grid;gap:8px}
+.chr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:14px;align-items:center}
+.chr .bar{grid-column:1/-1;height:6px;background:var(--soft);border-radius:9px;overflow:hidden}
+.chr .bar i{display:block;height:100%;background:var(--ok)}
+.chr .bar i.lo{background:var(--red)}
+.tip{margin-top:20px;font-size:14px;color:var(--mute)}
+select{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
+.big{font-size:clamp(56px,10vw,96px);font-weight:900;line-height:1;margin:6px 0}
+.pass{color:var(--ok)}.fail{color:var(--red)}
+.rev{margin-top:20px;display:grid;gap:12px}
+.rev div{border-left:4px solid var(--red);padding:6px 0 6px 12px}
+.rev p{margin:0}
+.rev .y{color:var(--red)}.rev .c{color:var(--ok);font-weight:700}
+.nums{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.num{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--card)}
+.num b{display:block;font-size:32px;font-weight:900;line-height:1.05}
+.num span{font-size:15px}
+.num em{display:block;font-style:normal;color:var(--mute);font-size:13px;margin-top:4px}
+.grp{font-size:18px;font-weight:800;margin:26px 0 10px}
+.grp:first-of-type{margin-top:0}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer a{color:inherit}
+@media (prefers-reduced-motion:no-preference){.prog i{transition:width .25s}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div>
+   <h1>Texas written test practice</h1>
+   <p>242 questions written from the Texas Driver Handbook (DL-7, January 2026). The real test has 30 questions, and you need 21 right (70%) to pass.</p>
+   <nav id="modes">
+    <button data-m="test" aria-pressed="true">30-question test</button>
+    <button data-m="study" aria-pressed="false">Study a chapter</button>
+    <button data-m="miss" aria-pressed="false">My mistakes</button>
+    <button data-m="nums" aria-pressed="false">Key numbers</button>
+   </nav>
+  </div>
+  <div class="stats">
+   <div class="stat"><b id="sBest">–</b><span>best test score</span></div>
+   <div class="stat"><b id="sSeen">0</b><span>questions tried</span></div>
+   <div class="stat"><b id="sMiss">0</b><span>to retry</span></div>
+  </div>
+ </div>
+</header>
+
+<main class="band">
+ <div class="wrap">
+  <div id="stage"></div>
+  <aside class="card">
+   <h2>Your chapters</h2>
+   <div class="ch" id="chs"></div>
+   <p class="tip">Your scores are saved in this browser only. Keys 1–4 pick an answer, and Enter goes to the next question.</p>
+  </aside>
+ </div>
+</main>
+
+<footer class="band">
+ <div class="wrap">Questions are written from the official <a href="https://www.dps.texas.gov/internetforms/forms/dl-7.pdf">Texas Driver Handbook (DL-7)</a>. They aren't the real DPS test questions. Laws change, so check the handbook if an answer looks off.</div>
+</footer>
+
+<script>
+{
+const CH={1:"Your license",2:"Inspection & equipment",3:"Insurance",4:"Right-of-way",5:"Signals, signs & markings",6:"Signaling, passing & turning",7:"Parking",8:"Speed",9:"Special situations",10:"Alcohol & drugs",11:"Crashes",12:"Pedestrians",13:"Bicycles",14:"Safety tips"};
+/* [chapter, question, [correct, wrong, wrong, wrong], explanation, sign shape] */
+const Q=[
+[1,"What score do you need to pass the Class C knowledge (written) test?",["70%","60%","75%","80%"],"You must score 70% or better on any knowledge exam: 21 of 30."],
+[1,"If you fail the knowledge or driving test, how long is your application held?",["90 days","30 days","60 days","1 year"],"Your application is held for 90 days. After 90 days or three failed exams, you need a new application and fee."],
+[1,"After how many failed exams do you need a new application and fee?",["Three","Two","Four","Five"],"After 90 days or three failed exams, a new application and fee are required."],
+[1,"After passing your exams, how long can you use the temporary license?",["45 days","30 days","60 days","90 days"],"The temporary license is good for 45 days or until your permanent card arrives."],
+[1,"How soon must you report a change of address to DPS?",["Within 30 days","Within 10 days","Within 60 days","At your next renewal"],"A change of address must be reported to DPS within 30 days."],
+[1,"For drivers 18 to 84, how long is a Texas driver license valid?",["8 years","4 years","6 years","10 years"],"Most licenses for people 18 and older are valid for eight years."],
+[1,"What does a new Class C license cost for someone aged 18 to 84?",["$33","$16","$25","$11"],"$32 for the license plus a $1 administrative fee = $33."],
+[1,"What happens if your renewal notice never arrives?",["Renewing on time is still your responsibility","Your license is extended automatically","DPS waives late fees","You can keep driving for 90 days"],"If you don't get the courtesy notice, it is still your responsibility to renew."],
+[1,"At least how often must you appear in person at a driver license office?",["Once every 16 years","Once every 8 years","Once every 4 years","Never, if you renew online"],"You must visit in person at least once every 16 years for a vision exam, photo, signature and fingerprints."],
+[1,"Who can supervise a learner license holder?",["A licensed driver at least 21 with one year of experience, in the front seat","Any licensed adult anywhere in the car","A licensed driver at least 18","Any passenger over 16"],"The licensed driver must be at least 21, have at least one year of driving experience, and sit beside the driver."],
+[1,"On the driving test, how many points deducted means you fail?",["More than 30","More than 20","More than 15","More than 40"],"Your application won't be approved if more than 30 points are deducted."],
+[1,"Which four basic skills is every driving test graded on?",["Control, observation, positioning, signaling","Speed, braking, parking, backing","Steering, speed, mirrors, horn","Parking, turning, merging, stopping"],"All drivers are graded on control, observation, positioning and signaling."],
+[1,"On the driving test, the quick stop is done at about what speed?",["20 mph","10 mph","30 mph","40 mph"],"You may be asked to stop as quickly as possible at about 20 mph without skidding."],
+[1,"On the driving test backing exercise, about how far will you back up?",["60 feet","20 feet","100 feet","200 feet"],"You back about 60 feet, slowly and as straight as possible."],
+[1,"Which is NOT allowed during the parallel parking test?",["An automated self-parking function","The back-up camera","Your mirrors","Looking over your shoulder"],"You may use a back-up camera, but an automated parking function is not allowed."],
+[1,"What should you avoid doing during the driving test?",["Carrying on a conversation","Using turn signals","Checking mirrors","Asking the examiner to repeat an instruction"],"Do not carry on a conversation during the driving exam."],
+[1,"Besides a peace officer, who can ask to see your driver license?",["Anyone you're involved in a crash with","Any store clerk","Any passenger","A parking attendant"],"Show your license to a peace officer, judge or trooper, and to anyone involved in a crash with you."],
+[1,"What is the maximum fine for a first conviction of driving without a license?",["$200","$100","$500","$1,000"],"A first conviction carries a fine of up to $200."],
+[1,"Drivers under 18 may use a phone while driving:",["Only in an emergency, even hands-free","With a hands-free device","At red lights","Only for navigation"],"Drivers under 18 may not use a wireless device, even hands-free, except in an emergency."],
+[1,"DPS may suspend your license after how many traffic convictions in 12 months?",["Four or more","Two or more","Three or more","Six or more"],"Four or more convictions in any 12-month period, or seven or more in 24 months."],
+[1,"What happens to a valid out-of-state license when you get a Texas license?",["You must surrender it","You keep both","It is mailed back to your old state after a year","It is punched and returned"],"You must surrender any valid out-of-state driver license."],
+[1,"Driving while your license is suspended (first offense) is:",["A Class C misdemeanor, fine up to $500","Only a warning","A felony","A $50 fine"],"Driving While License Invalid is a Class C misdemeanor with a fine of up to $500."],
+[1,"Which applicants must complete a driver education course?",["Everyone under 25","Only people under 18","Only people under 21","Everyone, at any age"],"Individuals younger than 25 must complete an approved driver education course."],
+[1,"The Impact Texas Drivers (ITD) course must be completed before:",["The driving exam","The vision exam","Paying the fee","Booking an appointment"],"All applicants must complete the ITD course for their age group before taking the driving exam."],
+[1,"A provisional (under 18) license holder may not drive between:",["Midnight and 5 a.m., except for work, school or emergencies","10 p.m. and 6 a.m. with no exceptions","9 p.m. and 5 a.m.","Sunset and sunrise"],"Phase Two drivers may not drive midnight to 5:00 a.m. unless needed for work, school activities or a medical emergency."],
+
+[2,"How often must a vehicle registered in Texas be inspected?",["Every year","Every two years","Only when sold","Every five years"],"All registered motor vehicles must be inspected each year at an official station."],
+[2,"Your foot brake must be able to stop the car at 20 mph within:",["25 feet","50 feet","15 feet","75 feet"],"The foot brake must stop the car within 25 feet at 20 mph."],
+[2,"A horn must be heard from at least:",["200 feet","100 feet","500 feet","50 feet"],"Horns must be heard for a minimum of 200 feet."],
+[2,"A rearview mirror must show the road behind you for at least:",["200 feet","100 feet","50 feet","500 feet"],"It must reflect a view of the highway for at least 200 feet to the rear."],
+[2,"What is the minimum legal tire tread depth?",["2/32 of an inch","1/32 of an inch","4/32 of an inch","1/4 of an inch"],"Tires must have a minimum tread depth of 2/32 of an inch."],
+[2,"Besides a muffler, what must all 1968 and later cars have?",["An exhaust emission system","Air bags","Anti-lock brakes","Daytime running lights"],"All 1968 or later models must have an exhaust emission system to reduce air pollution."],
+[2,"What is the purpose of an exhaust emission system?",["To reduce air pollution","To make the engine quieter","To improve fuel economy","To warm the cabin"],"It helps reduce air pollution."],
+[2,"Which equipment is NOT allowed on a private passenger car?",["A red light showing from the front","Backup lights","Up to three extra driving lights","Window tint that meets state rules"],"Red lights showing from the front are only for emergency vehicles. Sirens, muffler cutouts and radar jammers are also banned."],
+[2,"Your load may stick out past the LEFT side of the car by no more than:",["3 inches","6 inches","12 inches","It may not stick out at all"],"Nothing may extend more than 3 inches beyond the left side or 6 inches beyond the right side."],
+[2,"Your load may stick out past the RIGHT side of the car by no more than:",["6 inches","3 inches","12 inches","18 inches"],"Up to 6 inches beyond the right side, 3 inches on the left."],
+[2,"The slow-moving vehicle emblem is for vehicles that travel at:",["25 mph or less","35 mph or less","15 mph or less","45 mph or less"],"Slow-moving vehicles are designed to go 25 mph or less."],
+[2,"The rear red reflectors on a car must be visible from:",["600 feet","200 feet","1,000 feet","300 feet"],"Two red reflectors, 15 to 60 inches high, visible up to 600 feet."],
+[2,"How many working brake lights must a modern car have?",["Two, plus the third light if the car has one","One","Two, the third is optional even if fitted","Four"],"Two working brake lights are required, and if the car has a high-mounted third light, all three must work."],
+[2,"When must you not use backup lights?",["When the car is moving forward","At night","In the rain","When parked"],"Backup lights may not be used when the vehicle is moving forward."],
+[2,"How soon must you register a newly purchased vehicle?",["Within 30 days","Within 10 days","Within 60 days","Within 90 days"],"An owner must register a newly purchased vehicle within 30 days."],
+[2,"After moving to Texas, how long can you drive your car on out-of-state registration?",["30 days","90 days","6 months","1 year"],"A new resident's vehicle may be driven for 30 days, then it must be registered in Texas."],
+[2,"How long are a buyer's temporary tags recognized?",["60 days","30 days","90 days","14 days"],"Buyers' temporary tags are recognized for 60 days."],
+[2,"Can a car with a dealer's temporary cardboard tag be used for the driving test?",["No","Yes","Only with a dealer present","Only on weekdays"],"Vehicles on dealer temporary cardboard tags may not be used for driver license driving exams."],
+
+[3,"What are Texas’ minimum liability insurance limits?",["$30,000 / $60,000 / $25,000","$15,000 / $30,000 / $10,000","$25,000 / $50,000 / $25,000","$50,000 / $100,000 / $50,000"],"$30,000 for one person's injury or death, $60,000 for two or more people, and $25,000 for property damage."],
+[3,"What is the fine for a first conviction of driving without insurance?",["$175 to $350","$50 to $100","$500 to $1,000","Up to $2,000"],"First conviction: a fine of $175 to $350."],
+[3,"For a second no-insurance conviction, the owner’s vehicle can be impounded for:",["180 days","30 days","90 days","1 year"],"Second and later convictions: license suspension, a $350 to $1,000 fine and 180 days' impoundment."],
+[3,"Is an insurance card shown on your phone acceptable proof of insurance?",["Yes","No, it must be paper","Only during a crash","Only if the officer agrees"],"An image on a wireless device with the standard insurance information is accepted."],
+[3,"When must you show proof of financial responsibility (insurance)?",["When applying for a license, registering, inspecting, or when asked by an officer or someone in a crash","Only after a crash","Only at renewal","Only when buying a car"],"You show it when applying for a license, registering or inspecting a vehicle, and to police or others in a crash."],
+[3,"If a court judgment from a crash isn’t paid within how many days, your license can be suspended?",["60 days","30 days","90 days","1 year"],"A judgment not satisfied within 60 days can lead to suspension."],
+[3,"If you are required to keep proof of financial responsibility for the future (SR-22), for how long?",["Two years from the most recent conviction","Six months","One year","Five years"],"Proof must be maintained for two years from the most recent conviction date."],
+
+[4,"A two-lane road meets a divided highway or one with 3+ lanes. Who yields?",["The driver on the two-lane road","The driver on the larger road","Whoever arrives second","The driver on the right"],"Vehicles on the single or two-lane road must yield to those on the divided or 3+ lane road."],
+[4,"An unpaved road meets a paved road. Who yields?",["The driver on the unpaved road","The driver on the paved road","The faster driver","The driver turning right"],"Vehicles on the unpaved road yield to vehicles on the paved road."],
+[4,"At an intersection with no signs or signals, you yield to:",["A vehicle entering or approaching from your right","A vehicle on your left","The larger vehicle","Nobody, if you got there first"],"Yield to any vehicle that has entered or is approaching the intersection on your right."],
+[4,"When turning left, you must yield to:",["Oncoming vehicles going straight","Nobody on a green light","Vehicles behind you","Only pedestrians"],"Always yield to any vehicle coming straight through from the other direction."],
+[4,"Coming out of a driveway, alley or parking lot, you must:",["Stop before the sidewalk and yield to vehicles and pedestrians","Slow down and merge","Honk and pull out","Stop only if a car is coming"],"Stop before the sidewalk and yield to all approaching vehicles and pedestrians."],
+[4,"At a T-intersection, the driver on the road that ends must:",["Stop and yield to traffic on the through street","Go first","Yield only to the right","Flash headlights"],"The driver on the street that ends must stop and yield to vehicles on the through street."],
+[4,"A driver on a highway frontage road must yield to vehicles:",["Entering or leaving the highway","Already ahead on the frontage road only","Going faster","Turning right only"],"Frontage road drivers yield to vehicles entering or leaving the highway."],
+[4,"On a road with 3+ lanes in one direction, two cars move into the same lane from opposite sides. Who yields?",["The car coming from the right","The car coming from the left","The slower car","The car behind"],"A vehicle entering from the right yields to one entering the same lane from the left."],
+[4,"When a train is approaching a railroad crossing, stop:",["Between 15 and 50 feet from the nearest rail","Right at the rail","Within 10 feet of the gate","At least 100 feet away"],"Stop between 15 and 50 feet from the nearest rail."],
+[4,"You must stop at a railroad crossing when a train is within about:",["1,500 feet","500 feet","3,000 feet","1 mile"],"Stop when an approaching train is within about 1,500 feet and sounding its signal."],
+[4,"Your car stalls on the tracks and a train is coming. You should:",["Get out and run toward the train, off to the side of the tracks","Stay in the car with your seat belt on","Try to restart the engine","Run straight away from the train along the tracks"],"Get out quickly and run toward the approaching train, to the side of the tracks, to avoid flying debris."],
+[4,"Who always has the right-of-way at a railroad crossing?",["The train","The first vehicle to arrive","Emergency vehicles","Pedestrians"],"Trains cannot stop at crossings. Trains always have the right-of-way."],
+[4,"If you hear a siren and see an emergency vehicle approaching, you should:",["Pull to the right edge of the road and stop","Speed up to clear the way","Stop in your lane immediately","Pull to the left"],"If traffic allows, pull to the right edge of the road and stop."],
+[4,"You may not follow a fire truck answering an alarm within:",["500 feet","100 feet","300 feet","1,000 feet"],"Do not follow within 500 feet of a fire truck answering an alarm or an ambulance with its lights on."],
+[4,"Speed limit 45 mph, and a police car is stopped on the shoulder with lights flashing. You can’t change lanes. Slow to:",["25 mph","35 mph","40 mph","15 mph"],"Slow to 20 mph below the posted limit, or move out of the lane nearest the stopped vehicle."],
+[4,"Speed limit 20 mph, and an emergency vehicle is stopped with lights on. You must slow to:",["5 mph","10 mph","15 mph","No change needed"],"When the posted limit is less than 25 mph, slow to 5 mph."],
+[4,"A school bus ahead is stopped with red lights flashing. You must:",["Stop, from either direction","Stop only if behind it","Slow to 10 mph and pass","Stop only if children are visible"],"If a school bus is showing alternating flashing red lights, you must stop from either direction."],
+[4,"After stopping for a school bus, you may go when:",["The bus moves, the driver waves you on, or the red lights stop flashing","The children are on the sidewalk","You’ve waited 30 seconds","The stop arm starts to fold"],"Don't pass until the bus resumes motion, the driver signals you, or the red lights stop flashing."],
+[4,"When do you NOT have to stop for a school bus with flashing red lights?",["It is on a different road, or in a highway loading zone where people may not cross","You are on a two-lane road going the other way","You are in a hurry","It is after school hours"],"No stop is needed for a bus on a different road, or on a controlled-access highway loading zone where pedestrians can't cross."],
+[4,"Fine for a first conviction of illegally passing a stopped school bus:",["$500 to $1,250","$100 to $200","$50 to $500","$2,000"],"First conviction: $500 to $1,250."],
+[4,"A pedestrian starts crossing on a green light, then the light changes. You must:",["Still let the pedestrian finish crossing","Go, since your light is green","Honk to hurry them","Drive around them"],"If the light changes after a pedestrian has entered the crosswalk, still give them the right-of-way."],
+[4,"At a pedestrian hybrid beacon, alternating flashing red lights mean:",["Stop, then go if the crosswalk is clear","Keep going","Slow down only","Stop and wait for green"],"Alternating flashing red: stop, then go if clear."],
+[4,"Right-of-way is something that is:",["Given, not taken","Taken by the first driver","Owned by the bigger vehicle","Only for pedestrians"],"In every situation, right-of-way is something given, not taken."],
+
+[5,"A police officer directing traffic tells you to go through a red light. You should:",["Follow the officer’s directions","Wait for green","Turn right instead","Honk and wait"],"Obey an officer directing traffic, even if it is something normally against the law."],
+[5,"At a steady red light, you may:",["Turn right after a full stop, unless a sign prohibits it","Never turn","Turn right without stopping","Turn left onto any street"],"After stopping, you may turn right (and left if both streets are one-way) unless prohibited, yielding to pedestrians and traffic."],
+[5,"When may you turn left on a red light?",["From a one-way street onto another one-way street, after stopping","Never","Any time after stopping","Only at night"],"You may turn left on red if both streets are one-way, unless prohibited."],
+[5,"A flashing red light means:",["Stop completely, then go when safe","Slow down and go","The light is broken; ignore it","Stop only if cars are coming"],"Treat it like a stop sign. Stop completely, then proceed when safe."],
+[5,"A steady yellow light means:",["Stop before the crosswalk if you can do so safely","Speed up to beat the red","Stop immediately, no matter what","Go, the light just turned"],"Stop if you can safely, otherwise proceed cautiously through the intersection."],
+[5,"A flashing yellow light means:",["Slow down and proceed with caution","Stop","Speed up","Yield to the right"],"A flashing yellow light warns drivers to slow down and proceed with caution."],
+[5,"A flashing yellow left-turn arrow means:",["You may turn left but must yield to oncoming traffic","Protected left turn: oncoming traffic is stopped","Do not turn left","Stop, then turn"],"You may turn left but must yield the right-of-way to oncoming traffic."],
+[5,"A green arrow showing together with a red light means:",["You may go in the arrow’s direction after yielding","Stop and wait","The signal is broken","Turn in any direction"],"You may proceed carefully in the direction of the arrow after yielding to vehicles and pedestrians."],
+[5,"Turning left on a solid green light (no arrow), you must:",["Yield to oncoming traffic","Go first","Wait for the arrow","Flash your lights"],"You can turn left on green, but must yield to all oncoming traffic."],
+[5,"What does a yellow sign usually mean?",["General warning","Construction","Motorist services","Regulation"],"Yellow = general warning or caution."],
+[5,"What does an orange sign mean?",["Construction and maintenance warning","Recreation area","School zone","Hospital ahead"],"Orange = construction and maintenance warning."],
+[5,"What do blue signs show?",["Motorist services","Warnings","Recreation","Directions"],"Blue = motorist services guidance (gas, food, lodging)."],
+[5,"What do brown signs show?",["Public recreation and scenic areas","Construction","Services","Regulations"],"Brown = public recreation and scenic guidance."],
+[5,"What does a green sign show?",["Direction guidance and permitted movements","Warnings","Construction","Services"],"Green = movements permitted, direction guidance."],
+[5,"What does a sign with this shape always mean?",["Stop","Yield","Warning","Railroad"],"The octagon is used only for stop signs.","oct"],
+[5,"What does a sign with this shape always mean?",["Yield","Stop","No passing","School"],"The equilateral triangle (point down) is used only for yield signs.","tri"],
+[5,"A sign with this shape is used for:",["School zones and school crossings","Railroads","Hospitals","Rest areas"],"The pentagon is for school advance and school crossing signs.","pent"],
+[5,"A round sign like this is used for:",["Railroad advance warning","Stop","Speed limit","Hospital"],"Round signs are railroad advance warning signs.","circ"],
+[5,"A sign with this pennant shape warns of:",["A no-passing zone","A school","A curve","A railroad"],"The pennant (on the left side of the road) warns of a no-passing zone.","pen"],
+[5,"A diamond-shaped sign like this warns of:",["Existing or possible hazards","Regulations","Directions","Services"],"The diamond is used only to warn of hazards on or next to the road.","dia"],
+[5,"Vertical rectangle signs are generally for:",["Regulations, like speed limits","Warnings","Directions","Services"],"Vertical rectangles are generally regulatory signs. Horizontal rectangles are generally guide signs."],
+[5,"When you see a warning sign, you should:",["Pay attention, follow it, and slow to at least the posted speed","Only notice it if there’s a hazard","Speed up to clear the area","Stop"],"Pay attention, follow instructions, and reduce speed to at least the posted speed."],
+[5,"A yellow advisory speed sign under a curve sign shows:",["The highest safe speed for the curve","The minimum speed","The legal speed limit","Truck speed only"],"It gives the highest speed at which you can safely travel around the curve."],
+[5,"A sign shows two left-turn lanes. What is true?",["The left lane must turn left; the other lane may turn left or go straight","Both lanes must turn left","Only the right lane may turn","Neither lane may go straight"],"Traffic in the left lane must turn left; traffic in the other lane has a choice."],
+[5,"A school zone speed limit applies:",["When the yellow lights are flashing","All day on school days","Only when children are visible","Only in the morning"],"The school zone speed is in effect when the yellow light is flashing."],
+[5,"What is prohibited in a posted school zone?",["Using a wireless communication device","Using headlights","Using the radio","Driving with windows down"],"The use of a wireless communication device is prohibited in the school zone."],
+[5,"At an all-way stop, two cars arrive at the same time. Who goes first?",["The car on the right","The car on the left","The bigger car","The car going straight"],"Go in the order you arrived. If two arrive at once, yield to the vehicle on your right."],
+[5,"On a road with several lanes in your direction, the far left lane is for:",["Passing only","Slow traffic","Trucks","Turning right"],"Slower traffic should use a lane other than the farthest left lane, which is for passing only."],
+[5,"The center lane marked with left-turn arrows is used for:",["Left turns only, never passing or through travel","Passing slow cars","Emergency stops","Merging onto the road"],"The center lane is only for vehicles turning left, entered where you can slow down and turn safely."],
+[5,"Double solid white lines between lanes mean:",["Do not change lanes or cross","Passing allowed","Bike lane","Merge ahead"],"Crossing is prohibited where there are double solid white lines."],
+[5,"A red X over a lane means:",["Do not drive in that lane","Lane closing soon, prepare to leave","Lane open","Toll lane"],"Red X: don't drive in that lane. Yellow X: prepare to vacate. Green arrow: OK to drive."],
+[5,"A steady yellow X over a lane means:",["Prepare to safely leave that lane","Lane open","Stop","Lane for buses"],"A steady yellow X means prepare to vacate the lane because a lane control change is being made."],
+[5,"On a one-way street, the broken lines between lanes are:",["White","Yellow","Blue","Red"],"Lanes on one-way roads are marked with broken white lines."],
+[5,"A solid yellow line on your side of the center line means:",["No passing","Passing allowed","Bike lane","Shoulder"],"A solid yellow line on your side marks a no-passing zone."],
+[5,"There is no white stop line at a red light. Where do you stop?",["Before the crosswalk","In the crosswalk","At the curb line","Past the crosswalk"],"Where stop lines are missing, stop before the crosswalk."],
+[5,"Barricade stripes slope down to the right. This means:",["Bear (pass) to the right","Bear to the left","Stop","Road closed"],"Stripes sloping down to the right mean bear right."],
+[5,"Fines for traffic offenses in a work zone double when:",["Workers are present","It is daytime","Cones are out","Always"],"Fines double in a construction or maintenance zone when workers are present."],
+[5,"A flag person signals you to stop. You should:",["Stop in your lane without veering, and wait to be told to go","Steer around slowly","Stop on the shoulder","Proceed if no one is coming"],"Stop in your lane, don't veer right or left, and don't go until the flag person tells you to."],
+[5,"Driving around a barricade where water covers the road is:",["A Class B misdemeanor: up to $2,000 and/or 180 days in jail","A $25 fine","Legal if your car is high","A warning only"],"It's a Class B misdemeanor, punishable by up to $2,000 and/or up to 180 days in jail."],
+[5,"An “added lane” sign shows two roads coming together and a new lane starting. You must:",["Watch for traffic in the new lane; you aren’t required to merge","Merge immediately","Stop","Yield to all traffic"],"An additional lane begins. You are not required to merge, but watch for traffic in the new lane."],
+[5,"A “lane ends” sign means that if you are in the right lane, you should:",["Merge into the left lane","Speed up","Stop at the end","Use the shoulder"],"The lane ends ahead. If driving in the right lane, merge left."],
+[5,"A “Do Not Pass” sign means:",["You may not pass other vehicles","Pass with care","Trucks may not pass","Passing allowed on the right"],"Do not pass other vehicles."],
+[5,"A white sign reading “Keep right” is placed before:",["An island or median: drive to the right of it","A right turn only lane","A lane that ends","A slow vehicle"],"Drive to the right of this sign; it is used in advance of islands and medians."],
+[5,"A white sign says “Slower traffic keep right”. It means:",["Stay in the right lane if you are driving slower than other traffic","Right lane closed","Trucks only on the right","Merge right now"],"Stay in the right-hand lane if you are driving slower than other vehicles."],
+[5,"A railroad crossbuck (white X sign) means:",["Slow down, look, listen, and be ready to yield to a train","A train is coming now","Stop always","Crossing closed"],"Crossbucks mark the tracks. Slow down, look, listen and be prepared to yield."],
+[5,"On interstate highways, mileposts are placed every:",["1 mile","5 miles","10 miles","Half mile"],"Mileposts are erected every mile on interstate highways."],
+[5,"At a gate-and-flashing-light railroad crossing, you should stop when:",["The lights start flashing, before the gate lowers","The gate is fully down","You see the train","The bell stops"],"Stop when the lights begin to flash before the gate lowers, and stay stopped until gates rise and lights stop."],
+
+[6,"How far ahead must you signal before turning or stopping?",["At least 100 feet","At least 50 feet","At least 200 feet","At least 30 feet"],"Signal continuously for at least 100 feet before turning or stopping."],
+[6,"If you can’t get into the proper lane within half a block of your turn, you should:",["Not turn; continue straight ahead","Turn from the wrong lane carefully","Stop and wait for a gap","Back up"],"If you can't reach the proper lane within one-half block, don't turn; continue straight."],
+[6,"You realize you’re in the wrong lane as you enter an intersection. You should:",["Continue in your lane and turn later","Swerve into the correct lane","Stop in the intersection","Turn from where you are"],"Never make a last-minute turn. Continue ahead and find another way."],
+[6,"You may not drive on the left half of the road within how many feet of an intersection, bridge or railroad crossing?",["100 feet","50 feet","200 feet","500 feet"],"Never drive on the left within 100 feet of an intersection, railroad crossing, bridge, viaduct or tunnel."],
+[6,"Passing on a two-lane road, you must be back in your lane before an oncoming car comes within:",["200 feet","100 feet","500 feet","50 feet"],"You need enough time to return before an approaching car comes within 200 feet of you."],
+[6,"After passing, when is it safe to return to the right lane?",["When you can see the passed car in your rearview mirror","As soon as your rear bumper clears it","After counting to two","When the other driver flashes lights"],"Wait until you can see the car you passed in your rearview mirror."],
+[6,"When another car is passing you, you should:",["Not increase your speed, and stay in your lane","Speed up","Move left","Brake hard"],"Don't increase your speed, stay in your lane, and make the pass easy."],
+[6,"Passing on the right is allowed:",["On a paved shoulder when the car ahead is turning left or stopped, or where there are 2+ lanes each way","By driving onto the grass","Whenever the left lane is busy","Never in Texas"],"You may pass on the right when there are 2+ lanes each way, on a one-way road, or on a paved shoulder for a slowing, stopped or left-turning vehicle. Never off the pavement."],
+[6,"When making a right turn, keep your car:",["As close as possible to the right edge of the road","In the center of the road","Toward the left lane","Wherever there’s space"],"Keep as close as possible to the right edge of the road."],
+[6,"A hand signal with the left arm straight out means:",["Left turn","Right turn","Stop","Slow down"],"Left arm straight out = left turn. Arm bent up = right turn. Arm bent down = stop or slow."],
+[6,"A hand signal with the left arm bent upward means:",["Right turn","Left turn","Stop","Pass me"],"Left arm bent up at the elbow = right turn."],
+[6,"A hand signal with the left arm pointing down means:",["Stop or slow down","Left turn","Right turn","Go ahead"],"Left arm bent down = stop or slow down."],
+[6,"When signaling a stop, what can you do to attract attention?",["Pump your brakes a few times","Flash high beams","Honk twice","Turn on hazard lights"],"When signaling a stop, pump your brakes a few times to attract attention."],
+[6,"Turning left onto a one-way street, you should enter:",["The lane where you interfere least with other traffic","The far right lane always","Any lane","The center lane"],"Enter the one-way street in the lane where you will interfere least with other traffic."],
+[6,"Should you keep your foot on the brake or clutch while turning?",["No, slow down before the turn","Yes, brake through the turn","Only on hills","Only in rain"],"Slow down before the turn. Don't use the brake or clutch while turning."],
+
+[7,"How close to a fire hydrant may you park?",["No closer than 15 feet","No closer than 10 feet","No closer than 20 feet","No closer than 5 feet"],"Do not park within 15 feet of a fire hydrant."],
+[7,"How close to a crosswalk at an intersection may you park?",["No closer than 20 feet","No closer than 15 feet","No closer than 30 feet","No closer than 10 feet"],"Do not park within 20 feet of a crosswalk at an intersection."],
+[7,"How close to a stop sign, yield sign or traffic signal may you park?",["No closer than 30 feet","No closer than 20 feet","No closer than 15 feet","No closer than 50 feet"],"Do not park within 30 feet of the approach to a stop sign, yield sign or signal."],
+[7,"How close to a railroad crossing may you park?",["No closer than 50 feet","No closer than 30 feet","No closer than 20 feet","No closer than 100 feet"],"Do not park within 50 feet of the nearest rail of a railroad crossing."],
+[7,"How close to a fire station driveway (same side of the street) may you park?",["No closer than 20 feet","No closer than 15 feet","No closer than 50 feet","No closer than 75 feet"],"20 feet on the same side, or 75 feet on the opposite side of the street from the entrance."],
+[7,"When parallel parked, your wheels may be no more than how far from the curb?",["18 inches","12 inches","6 inches","24 inches"],"Aim for about 6 inches. Do not park more than 18 inches from the curb."],
+[7,"Parking UPHILL with a curb, turn your front wheels:",["Away from the curb, so the back of the tire rests against it","Toward the curb","Straight","Either way"],"Uphill with a curb: turn the wheels away so the back of the front wheel rests against the curb."],
+[7,"Parking DOWNHILL with a curb, turn your front wheels:",["Toward the curb","Away from the curb","Straight ahead","To the left"],"Downhill: turn the wheels toward the curb."],
+[7,"Parking UPHILL with no curb, turn your front wheels:",["To the right, toward the edge of the road","To the left","Straight ahead","It doesn’t matter"],"With no curb, turn the wheels to the right so the car rolls away from traffic."],
+[7,"Where are you NOT allowed to stop, stand or park?",["On a bridge, on railroad tracks, in an intersection, or on a crosswalk","Beside a curb on a residential street","In a marked parking space","In a driveway you own"],"Never stop, stand or park on a bridge, railroad track, crosswalk, sidewalk or within an intersection."],
+[7,"Before leaving your parked car, you must:",["Turn off the engine, set the parking brake and remove the key","Just put it in park","Leave it running if you’ll be quick","Lock the doors only"],"Turn the engine off, set the brake, remove the key, and turn wheels to the curb on a hill."],
+[7,"Fine for a first offense of parking in a disabled space without a placard:",["$500 to $750","$50 to $100","$200","$1,250"],"$500 to $750 for the first offense, rising to $1,250 for five or more."],
+[7,"Can you park in the striped area next to a disabled parking space?",["No, it’s for wheelchair lifts","Yes, if only briefly","Yes, at night","Yes, with hazards on"],"Striped areas next to disabled spaces are for wheelchair lifts."],
+[7,"Coasting downhill in neutral is:",["Illegal","Legal and saves fuel","Allowed for automatics","Allowed under 30 mph"],"It is illegal to coast on a downgrade with the gears in neutral."],
+[7,"If you must stop on a rural highway, your car must be visible from at least:",["200 feet in each direction","100 feet","500 feet","50 feet"],"Make sure your vehicle can be seen for at least 200 feet from each direction."],
+
+[8,"What following distance should you keep at speeds above 30 mph in good conditions?",["4 seconds","2 seconds","1 second","6 seconds"],"Above 30 mph, keep a 4-second gap. At 30 mph or less, at least 2 seconds. More in poor conditions."],
+[8,"What is the minimum following distance at 30 mph or less in good conditions?",["2 seconds","1 second","4 seconds","3 car lengths"],"For speeds of 30 mph or less, the minimum is 2 seconds."],
+[8,"How long does the average driver take to think, react and start braking?",["1½ seconds","½ second","3 seconds","5 seconds"],"It takes the average person 1-1/2 seconds to think, react and apply the brakes."],
+[8,"About how far does a car going 70 mph travel before stopping (dry road, good brakes)?",["387 feet","229 feet","303 feet","500 feet"],"Total stopping distance at 70 mph is about 387 feet."],
+[8,"About how far does a car going 50 mph travel before stopping?",["229 feet","164 feet","303 feet","109 feet"],"About 229 feet at 50 mph."],
+[8,"About how far does a car going 20 mph travel before stopping?",["63 feet","25 feet","109 feet","40 feet"],"About 63 feet at 20 mph."],
+[8,"About how far does a car going 60 mph travel before stopping?",["303 feet","229 feet","387 feet","250 feet"],"About 303 feet at 60 mph."],
+[8,"What is the speed limit in an urban district unless posted otherwise?",["30 mph","25 mph","35 mph","40 mph"],"The urban district speed limit is 30 mph."],
+[8,"What is the speed limit in an alley?",["15 mph","10 mph","20 mph","25 mph"],"Alleys: 15 mph."],
+[8,"Unless posted, the speed limit for cars on a numbered Texas or U.S. highway outside an urban district is:",["70 mph","65 mph","60 mph","75 mph"],"Numbered highways outside urban districts: 70 mph for passenger cars."],
+[8,"Unless posted, the speed limit on a highway NOT numbered by Texas or the U.S., outside an urban district, is:",["60 mph","70 mph","55 mph","50 mph"],"Unnumbered highways outside urban districts: 60 mph."],
+[8,"Does a posted limit of 55 mph mean 55 is always safe?",["No: drive slower when conditions require it","Yes, always","Yes, in daylight","Only for trucks"],"The basic speed law: never drive faster than is safe for conditions, whatever the posted limit."],
+[8,"At 60 mph, your field of vision shrinks to about:",["One-fifth","Two-thirds","One-half","Two-fifths"],"Stationary 180°+; 20 mph about 2/3; 40 mph about 2/5; 60 mph about 1/5."],
+[8,"Which vehicles does the Slow Down or Move Over law cover when stopped with lights on?",["Police, fire, EMS, tow trucks, utility and TxDOT vehicles","Only police cars","Only ambulances","Any parked car"],"It covers emergency, law enforcement, fire, tow, utility service and TxDOT vehicles."],
+[8,"Mail, delivery or trash trucks are stopped in the road. You should:",["Proceed with caution and change lanes if possible","Honk until they move","Pass on the shoulder","Ignore them"],"Proceed with caution and, if possible, change lanes before passing."],
+[8,"In the dark or bad weather, you should be able to stop within:",["The distance you can see ahead","100 feet","Your headlight range plus 50 feet","3 car lengths"],"Always be able to stop within the distance you can see ahead. Don't overdrive your vision."],
+
+[9,"When must your headlights be on?",["From 30 minutes after sunset to 30 minutes before sunrise, and when you can’t see 1,000 feet","Only after dark","From sunset to sunrise","Only in rain"],"Headlights: 30 minutes after sunset until 30 minutes before sunrise, or whenever you can't see clearly for 1,000 feet."],
+[9,"Dim your high beams when an oncoming vehicle is within:",["500 feet","300 feet","1,000 feet","200 feet"],"Use low beams within 500 feet of an approaching vehicle."],
+[9,"Dim your high beams when following another vehicle within:",["300 feet","500 feet","100 feet","1,000 feet"],"Use low beams when following within 300 feet."],
+[9,"Which lights should you use in fog, heavy rain or dust?",["Low beams","High beams","Parking lights only","Hazard lights only"],"Use low beam headlights in fog, heavy rain, sleet, snow or dust."],
+[9,"If you must park on an unlighted highway at night, use:",["Parking lights or low beams","High beams","No lights","Interior light"],"Leave your parking lights or low beam headlights on."],
+[9,"An oncoming car’s headlights are blinding you. Look:",["Toward the lower right side of your lane","Straight into the lights","At the center line","Down at the dashboard"],"Shift your eyes down to the lower right side of your traffic lane."],
+[9,"When entering a freeway, you must:",["Yield to vehicles already on the freeway and speed up to merge","Stop at the end of the ramp","Merge slowly","Expect traffic to make room"],"Yield to vehicles already on the highway, signal, and speed up to merge with traffic."],
+[9,"To fight highway hypnosis, stop at least every:",["2 hours or 100 miles","4 hours or 200 miles","1 hour","6 hours"],"Stop at least every two hours or every 100 miles."],
+[9,"How many hours a day at most should you drive?",["Eight","Six","Ten","Twelve"],"Do not drive more than eight hours per day."],
+[9,"Freeway exit signs are usually placed at least how far before the exit?",["1,000 yards","100 yards","500 feet","5 miles"],"Exit signs are usually at least 1,000 yards ahead of the exit."],
+[9,"Your car starts to skid. The first thing to do is:",["Take your foot off the gas and steer in the direction of the skid","Brake hard","Steer the opposite way","Speed up"],"Don't brake hard. Take your foot off the gas and turn the wheel in the direction of the skid."],
+[9,"You have a blowout. You should:",["Take your foot off the gas, steer straight, and brake gently","Brake hard immediately","Swerve to the shoulder","Speed up to keep control"],"Don't brake hard. Ease off the gas, steer straight and gently apply the brakes."],
+[9,"Your brakes fail. You should:",["Shift to a lower gear and apply the parking brake carefully","Turn off the engine","Swerve off the road","Pump the gas"],"Use the parking brake cautiously so it doesn't lock, and shift to a lower gear."],
+[9,"Your right wheels drop off the pavement. You should:",["Ease off the gas, slow down, then carefully steer back on","Brake hard and jerk back","Speed up","Steer sharply left right away"],"Don't brake hard or swing back. Slow down, check traffic, then drive back carefully."],
+[9,"Going down a steep hill, you should:",["Shift to a lower gear","Shift to neutral","Hold the clutch in","Turn off the engine"],"Use a low gear. Never coast in neutral or with the clutch pressed."],
+[9,"In a roundabout, traffic flows:",["Counterclockwise, and you yield to cars already in the circle","Clockwise","Either way","Whoever is fastest goes first"],"Traffic flows counterclockwise. Yield to traffic already in the circle."],
+[9,"An ambulance approaches while you are inside a roundabout. You should:",["Leave the circle first, then pull over","Stop in the circle","Speed up around the circle","Back out"],"Don't stop inside the circle. Clear it first, then pull over."],
+[9,"In a multi-lane roundabout, you should not:",["Change lanes inside the circle","Signal when exiting","Yield on entry","Watch for bicycles"],"Choose your lane before entering and do not change lanes while in the circle."],
+[9,"How much moving water can float many cars?",["12 inches","6 inches","2 feet","3 feet"],"6 inches reaches the bottom of most cars; 12 inches floats many cars; 2 feet of rushing water carries away SUVs and trucks."],
+[9,"How much water reaches the bottom of most cars and can cause stalling?",["6 inches","2 inches","12 inches","18 inches"],"Six inches of water reaches the bottom of most cars, causing loss of control and possible stalling."],
+[9,"Passing a large truck on a level road takes how much longer than passing a car?",["3 to 5 seconds","1 second","10 seconds","No difference"],"On a level highway it takes three to five seconds longer to pass a truck."],
+[9,"A good rule for trucks’ blind spots:",["If you can’t see the driver in his side mirror, he can’t see you","Stay right behind the truck","Trucks can see all around","Stay beside the cab"],"If you can't see the truck driver in his side mirror, he can't see you."],
+[9,"After passing a truck, move back in front only when:",["You can see the entire front of the truck in your rearview mirror","You’re one car length ahead","The truck honks","Right away"],"Move back only when you can see the whole front of the truck in your rearview mirror."],
+[9,"A fully loaded tractor-trailer at 55 mph may need how far to stop?",["More than 400 feet","About 100 feet","About 240 feet","About 150 feet"],"A car at 55 mph stops in about 240 feet; a loaded tractor-trailer may need more than 400 feet."],
+[9,"A truck ahead is signaling right and swings left first. You should:",["Not pass on its right","Pass quickly on the right","Honk and pass","Pull alongside"],"Trucks make wide right turns. Don't pass on the right when a truck might turn right."],
+[9,"The most common crash between a car and a motorcycle happens when:",["A car turns left in front of a motorcycle","A motorcycle rear-ends a car","On the highway","In parking lots"],"The most common crash is a car making a left turn in front of a motorcycle at an intersection."],
+[9,"When following a motorcycle, keep a following distance of at least:",["4 to 6 seconds","2 seconds","1 second","10 seconds"],"Allow at least four to six seconds behind a motorcycle."],
+[9,"How much of a lane is a motorcycle entitled to?",["A full lane","Half a lane","The shoulder","Whatever’s left"],"Allow the motorcyclist a full lane width; don't share the lane."],
+[9,"Before turning right across a bike lane or near a cyclist, you should:",["Slow down and merge behind the bicycle, then turn","Speed up and turn in front","Honk","Turn from the left lane"],"Merge with bicycle traffic for a safe right turn; don't cut across the cyclist."],
+[9,"Is it legal in Texas to read or send text messages while driving?",["No","Yes, at low speed","Yes, at red lights","Yes, with one hand"],"It is against the law to read, write or send messages on a portable wireless device while driving."],
+[9,"If distractions make a driver react a half-second slower, crashes:",["Double","Rise slightly","Don’t change","Triple"],"If drivers react a half-second slower because of distractions, crashes double."],
+[9,"Your car breaks down. Which helps signal for help?",["Hazard lights, and a white cloth on the antenna or door, or a raised hood","High beams","Honking continuously","Leaving the car in the lane"],"Turn on emergency lights and tie a white cloth where it can be seen, or raise the hood."],
+
+[10,"For drivers 21 and older, the legal BAC limit is:",["0.08","0.05","0.10","0.02"],"A person 21 or over is legally intoxicated at a BAC of 0.08 or more."],
+[10,"For drivers under 21, how much alcohol is allowed?",["None: any detectable amount is an offense","0.02","0.05","0.08"],"Zero tolerance: any detectable amount of alcohol is an offense for a minor."],
+[10,"What sobers a person up after drinking?",["Only time","Black coffee","A cold shower","Exercise"],"Only time works. It takes about one hour for the body to get rid of each drink."],
+[10,"About how long does the body take to get rid of one drink?",["One hour","15 minutes","Three hours","Half a day"],"It takes about one hour for the body to rid itself of each drink."],
+[10,"Which contains about the same alcohol as a 12-ounce beer?",["A 5-ounce glass of wine or 1.5 ounces of liquor","A full bottle of wine","3 ounces of liquor","A pint of beer"],"12 oz beer, 5 oz wine and 1.5 oz liquor all have about the same alcohol."],
+[10,"Having an open container of alcohol in the passenger area is illegal:",["Whether the car is moving, stopped or parked on a public road","Only while moving","Only for the driver","Only after midnight"],"It's illegal regardless of whether the vehicle is moving, stopped or parked on a public highway. Fine up to $500."],
+[10,"Alcohol is a:",["Depressant","Stimulant","Hallucinogen","Pain killer"],"Alcohol is a depressant drug affecting coordination, judgment, perception and emotions."],
+[10,"An adult who refuses a breath or blood test will have their license suspended for:",["180 days","30 days","1 year","No suspension"],"Refusal: 180 days, up to 730 days for later offenses."],
+[10,"An adult whose test shows 0.08 BAC or more faces a license suspension of:",["90 days (first time)","30 days","180 days","2 years"],"90 days, or up to 365 days for later offenses."],
+[10,"For a first adult DWI conviction, possible jail time is:",["72 hours to 180 days","None","2 to 10 years","1 day only"],"First offense: up to $2,000, 72 hours to 180 days in jail, 90 to 365 days suspension."],
+[10,"The maximum fine for a first adult DWI is:",["$2,000","$500","$4,000","$10,000"],"Up to $2,000 for a first offense."],
+[10,"DWI with a passenger under 15 is a:",["State jail felony","Class C misdemeanor","Traffic ticket","Class B misdemeanor"],"A state jail felony, up to $10,000 and 180 days to 2 years in state jail."],
+[10,"“Implied consent” means that by driving in Texas you:",["Agree to give a breath or blood specimen if arrested for DWI","Agree to vehicle searches","Agree to pay tolls","Agree to random checkpoints"],"Drivers imply consent to breath or blood testing if arrested for driving while intoxicated."],
+[10,"Can caffeine make a drunk driver safe to drive?",["No","Yes, strong coffee works","Yes, energy drinks work","Only with food"],"Caffeine can't make a drunk driver sober."],
+[10,"Which over-the-counter medicines can affect driving?",["Antihistamines and cold medicines that cause drowsiness","None","Only prescription drugs","Only vitamins"],"Many over-the-counter drugs cause drowsiness; read labels, especially antihistamines and cold medicines."],
+
+[11,"If a written crash report to TxDOT is required, you must file it within:",["10 days","30 days","48 hours","60 days"],"File the TxDOT crash report no later than the 10th day after the crash."],
+[11,"You hit a parked, unattended car. You must:",["Find the owner, or leave a note with your name, address and what happened","Drive away if damage is small","Call your insurance only","Wait 10 minutes then leave"],"Locate the owner or attach a written notice with your name, address and the circumstances."],
+[11,"A minor crash on a freeway main lane and both cars can be driven. You should:",["Move to the frontage road, a cross street or a safe spot","Leave the cars where they are","Stop in the lane and wait for police","Drive home"],"If vehicles can be driven safely, move them as soon as possible to a safe location."],
+[11,"Someone is injured in a crash. Should you move them?",["Only if absolutely necessary","Yes, always to the curb","Yes, sit them up","Yes, to your car"],"Do not move or lift the victim unless absolutely necessary."],
+[11,"To stop serious bleeding:",["Press thick, clean cloth pads on the wound","Apply ice","Leave it alone","Raise the person up"],"Stop serious bleeding with thick cloth pads applied with pressure."],
+[11,"You should call the police after a crash when:",["Anyone is injured or killed, cars can't be moved, a driver leaves, or someone seems intoxicated","Only if your car is damaged","Never for minor crashes","Only if the other driver agrees"],"Notify police for any injury or death, immovable vehicles, a driver fleeing, or a suspected intoxicated driver."],
+[11,"Leaving the scene of a crash that caused a death is a:",["Second-degree felony","Misdemeanor","Traffic ticket","Civil matter only"],"Failure to stop in a fatal crash is a second-degree felony: up to $10,000 and 2 to 20 years."],
+
+[12,"A pedestrian carrying a white cane or with a guide dog is crossing. You should:",["Take every precaution, and come to a full stop if needed","Honk to warn them","Drive around them","Keep going if your light is green"],"The white cane means the person may be blind. Stop if that's what it takes to avoid danger."],
+[12,"If there is no sidewalk, pedestrians should walk:",["On the left side, facing traffic","On the right side","In the middle of the road","On either side"],"Walk on the left side of the road if there are no sidewalks."],
+[12,"A pedestrian crossing in the middle of the block, not in a crosswalk, must:",["Yield to vehicles","Be given the right-of-way","Raise a hand","Run"],"Pedestrians crossing outside a crosswalk must yield to all vehicles."],
+[12,"You see a pedestrian trying to cross. You should:",["Slow down, use the horn if needed, and be ready to stop","Speed up past them","Flash high beams","Swerve around"],"Slow down, use your horn if necessary, and be prepared to stop."],
+
+[13,"In Texas, a bicycle is legally:",["A vehicle, with the same rights and duties as a driver","A toy","A pedestrian","Only allowed on sidewalks"],"A bicycle is a vehicle; riders have the same rights and responsibilities as drivers."],
+[13,"At night, a bicycle must have a white front light visible from at least:",["500 feet","100 feet","300 feet","1,000 feet"],"A white front lamp visible 500 feet, plus a red rear reflector visible 50 to 300 feet."],
+[13,"A cyclist may use the full lane when the outside lane is narrower than:",["14 feet","10 feet","12 feet","20 feet"],"A cyclist need not keep right in an outside lane under 14 feet wide with no bike lane."],
+[13,"A cyclist doesn’t have to ride at the far right when:",["Passing, preparing to turn left, avoiding hazards, or the lane is too narrow to share","Never","Riding fast","It is raining"],"Exceptions: overtaking, preparing a left turn, unsafe road conditions, or a lane too narrow to share."],
+[13,"Bicyclists riding two abreast must:",["Stay in a single lane and not impede traffic","Use two lanes","Ride on the center line","Ride against traffic"],"Riders two abreast on a laned road must stay in a single lane and not impede traffic."],
+[13,"Traffic tickets received while riding a bicycle:",["Go on your driving record","Don’t count","Are only warnings","Go to your parents"],"All traffic convictions go on your driver record, whether on a bicycle or in a car."],
+
+[14,"Who must wear a seat belt?",["The driver and all passengers","Only the driver","Only front-seat riders","Only children"],"The driver and all passengers, regardless of age, must wear safety belts where fitted."],
+[14,"A child must ride in a child safety seat until:",["Age 8, unless taller than 4 feet 9 inches","Age 4","Age 12","They weigh 40 pounds"],"Children under 8 must be in a child seat unless they are more than 4'9\" tall."],
+[14,"How much more likely are you to be killed if thrown from your car?",["Five times","Twice","Ten times","No difference"],"Your chances of being killed are five times greater if you're thrown from the car."],
+[14,"Pulled over by police at night, you should:",["Pull right, turn on the dome light, and keep your hands on the wheel","Get out and walk to the officer","Search the glove box right away","Keep driving to your home"],"Pull to the right, turn off the engine, turn on hazard lights and the dome light, stay in the car with hands on the wheel."],
+[14,"Signing a traffic citation means:",["You promise to pay or contact the court; it isn’t admitting guilt","You admit guilt","You waive a trial","You accept points"],"Signing a citation is not admitting guilt; it's a promise to pay the fine or contact the court."],
+[14,"Carbon monoxide is:",["A colorless, odorless, deadly gas in exhaust","A harmless gas","A smelly smoke","Only from trucks"],"Carbon monoxide is a colorless, odorless, tasteless gas in exhaust fumes, and it is deadly."],
+[14,"When towing another vehicle, the tow connection may be no longer than:",["15 feet","10 feet","20 feet","25 feet"],"The drawbar, chain or rope may not be longer than 15 feet, with a white flag at least 12 inches square."],
+[14,"Children under what age may not ride in an open pickup bed (with few exceptions)?",["18","12","16","21"],"It's an offense to drive with a child younger than 18 in an open bed."],
+[14,"If you need to use your horn in traffic, you should:",["Tap it, don’t hold it down","Hold it down","Honk repeatedly","Never use it"],"Tap the horn; don't hold it down. Don't confront other drivers."],
+[14,"Defensive driving means:",["Staying alert, watching for trouble, and having a plan","Driving slowly at all times","Always taking the right-of-way","Following closely"],"Stay alert, look for trouble spots, have a plan of action, and protect others from their mistakes."],
+[14,"A neighborhood electric vehicle may only use roads with speed limits of:",["45 mph or less","35 mph or less","55 mph or less","30 mph or less"],"Neighborhood electric vehicles: 45 mph or less. Motor-assisted scooters: 35 mph or less."],
+[14,"Which is a sign of carbon monoxide danger to avoid?",["Leaving the motor running in a closed garage","Opening windows","Driving with fresh air","Turning off the engine when parked"],"Never leave the motor running in a garage or drive with a faulty exhaust."]
+];
+
+const NUMS=[
+["Parking",[["15 ft","from a fire hydrant"],["20 ft","from a crosswalk at an intersection"],["30 ft","from a stop sign, yield sign or signal"],["50 ft","from the nearest rail of a railroad crossing"],["20 / 75 ft","fire station driveway, same side / opposite side"],["18 in","max distance from the curb when parallel parked"]]],
+["Speed and distance",[["30 mph","urban district"],["15 mph","alley or beach"],["70 / 60 mph","numbered / unnumbered highway outside towns"],["2 / 4 sec","following distance at 30 mph or less / above 30"],["4–6 sec","behind a motorcycle"],["1½ sec","average reaction time"],["387 ft","stopping distance at 70 mph"],["20 below","Slow Down or Move Over (5 mph if limit under 25)"]]],
+["Lights and signals",[["100 ft","signal before turning or stopping"],["500 ft","dim high beams for oncoming cars"],["300 ft","dim high beams when following"],["30 min","headlights after sunset / before sunrise"],["1,000 ft","headlights on if you can't see this far"],["200 ft","be back in lane before an oncoming car is this close"]]],
+["Crossings and emergencies",[["15–50 ft","stop this far from the nearest rail"],["1,500 ft","stop if a train is this close"],["500 ft","don't follow a fire truck closer than this"],["100 ft","no driving on the left near intersections, bridges, rails"],["6 / 12 in","water that stalls / floats a car"]]],
+["License and law",[["70%","to pass (21 of 30)"],["90 days","application held after a failed test"],["45 days","temporary license"],["30 days","report a change of address"],["8 years","license validity, $33"],["0.08","adult BAC limit; any amount under 21"],["30/60/25","minimum insurance (thousands of $)"],["10 days","to file a TxDOT crash report"]]]
+];
+
+const SHAPES={
+oct:'<svg viewBox="0 0 100 100" aria-label="Octagon sign"><polygon points="30,4 70,4 96,30 96,70 70,96 30,96 4,70 4,30" fill="#c8102e" stroke="#fff" stroke-width="4"/><polygon points="30,4 70,4 96,30 96,70 70,96 30,96 4,70 4,30" fill="none" stroke="#999" stroke-width="1"/></svg>',
+tri:'<svg viewBox="0 0 100 100" aria-label="Downward triangle sign"><polygon points="4,10 96,10 50,92" fill="#fff" stroke="#c8102e" stroke-width="12" stroke-linejoin="round"/></svg>',
+pent:'<svg viewBox="0 0 100 100" aria-label="Pentagon sign"><polygon points="50,4 94,40 94,96 6,96 6,40" fill="#c6e34a" stroke="#111" stroke-width="4"/></svg>',
+circ:'<svg viewBox="0 0 100 100" aria-label="Round sign"><circle cx="50" cy="50" r="45" fill="#ffc72c" stroke="#111" stroke-width="4"/><path d="M22 22 78 78M78 22 22 78" stroke="#111" stroke-width="7"/></svg>',
+pen:'<svg viewBox="0 0 100 100" aria-label="Pennant sign"><polygon points="4,22 96,50 4,78" fill="#ffc72c" stroke="#111" stroke-width="4" stroke-linejoin="round"/></svg>',
+dia:'<svg viewBox="0 0 100 100" aria-label="Diamond sign"><rect x="18" y="18" width="64" height="64" rx="5" transform="rotate(45 50 50)" fill="#ffc72c" stroke="#111" stroke-width="4"/></svg>'
+};
+
+const KEY="txdl-v1";
+let S={q:{},best:null,tests:0};
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s&&s.q)S=s}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const idx=Q.map((_,i)=>i);
+const stage=document.getElementById("stage");
+
+let mode="test",run=null,studyCh=1;
+
+function stats(){
+ const vals=Object.values(S.q);
+ document.getElementById("sSeen").textContent=vals.length;
+ document.getElementById("sMiss").textContent=vals.filter(v=>v.last===0).length;
+ document.getElementById("sBest").textContent=S.best==null?"–":S.best+"/30";
+ document.getElementById("chs").innerHTML=Object.keys(CH).map(c=>{
+  const ids=idx.filter(i=>Q[i][0]==c),seen=ids.filter(i=>S.q[i]);
+  const r=seen.reduce((a,i)=>a+S.q[i].last,0),p=seen.length?Math.round(r/seen.length*100):0;
+  return `<div class="chr"><span>${c}. ${CH[c]}</span><span>${seen.length?p+"%":"–"} · ${seen.length}/${ids.length}</span><div class="bar"><i class="${p<70?"lo":""}" style="width:${seen.length?p:0}%"></i></div></div>`}).join("");
+}
+
+function start(list,label,scored){
+ run={list,label,scored,i:0,right:0,wrong:[],done:false,ans:null};
+ draw();
+}
+
+function draw(){
+ if(mode==="nums")return drawNums();
+ if(!run)return;
+ if(run.i>=run.list.length)return drawEnd();
+ const qi=run.list[run.i],[c,q,o,e,sh]=Q[qi];
+ if(!run.ord||run.ord.qi!==qi)run.ord={qi,o:shuf(o.map((t,k)=>({t,k})))};
+ const pct=Math.round(run.i/run.list.length*100);
+ stage.innerHTML=`<div class="card">
+  <div class="meta"><span>${esc(run.label)}</span><span>Question ${run.i+1} of ${run.list.length}${run.scored?` · ${run.right} right`:""}</span></div>
+  <div class="prog"><i style="width:${pct}%"></i></div>
+  ${sh?`<div class="sign">${SHAPES[sh]}</div>`:""}
+  <p class="q">${esc(q)}</p>
+  <div class="opts">${run.ord.o.map((x,n)=>`<button class="opt" id="o${n}" data-n="${n}" data-k="${n+1}">${esc(x.t)}</button>`).join("")}</div>
+  <div class="fb" id="fb"></div>
+  <div class="row"><button class="btn" id="next" hidden>Next question</button>${mode!=="test"?`<button class="btn alt" id="quit">Stop</button>`:""}</div>
+ </div>`;
+ run.ans=null;
+}
+
+function answer(n){
+ if(!run||run.ans!=null||run.i>=run.list.length)return;
+ const qi=run.list[run.i],[c,,o,e]=Q[qi],pick=run.ord.o[n],ok=pick.k===0;
+ run.ans=n;
+ document.querySelectorAll(".opt").forEach((b,m)=>{b.disabled=true;if(run.ord.o[m].k===0)b.classList.add("ok");else if(m===n)b.classList.add("bad")});
+ const v=S.q[qi]||{n:0,r:0};v.n++;if(ok)v.r++;v.last=ok?1:0;S.q[qi]=v;save();
+ if(ok)run.right++;else run.wrong.push({qi,pick:pick.t});
+ const fb=document.getElementById("fb");
+ fb.innerHTML=`<strong class="${ok?"pass":"fail"}">${ok?"Correct":"Not quite. Answer: "+esc(o[0])}</strong>${esc(e)}<small>Handbook chapter ${c}: ${esc(CH[c])}</small>`;
+ fb.classList.add("show");
+ const nx=document.getElementById("next");nx.hidden=false;nx.textContent=run.i+1>=run.list.length?"See results":"Next question";nx.focus({preventScroll:true});
+ stats();
+}
+
+function drawEnd(){
+ const t=run.list.length,r=run.right,p=Math.round(r/t*100),need=Math.ceil(t*.7),pass=r>=need;
+ if(run.scored&&!run.done){S.tests++;if(S.best==null||r>S.best)S.best=r;save();stats()}
+ run.done=true;
+ const byCh={};run.list.forEach(qi=>{const c=Q[qi][0];byCh[c]=byCh[c]||{t:0,w:0};byCh[c].t++});run.wrong.forEach(w=>byCh[Q[w.qi][0]].w++);
+ const weak=Object.keys(byCh).filter(c=>byCh[c].w).sort((a,b)=>byCh[b].w-byCh[a].w).slice(0,3);
+ stage.innerHTML=`<div class="card">
+  <div class="meta"><span>${esc(run.label)}</span><span>Finished</span></div>
+  <div class="big ${pass?"pass":"fail"}">${r}/${t}</div>
+  <p class="q">${pass?`You passed with ${p}%.`:`${p}%. You need ${need} right to pass.`}</p>
+  ${weak.length?`<p>Study next: ${weak.map(c=>`chapter ${c} (${esc(CH[c])}, ${byCh[c].w} missed)`).join(", ")}.</p>`:"<p>No mistakes. Try another test with new questions.</p>"}
+  <div class="row"><button class="btn" id="again">${mode==="test"?"New 30-question test":"Go again"}</button>${run.wrong.length?`<button class="btn alt" id="redo">Retry the ${run.wrong.length} I missed</button>`:""}</div>
+  ${run.wrong.length?`<h2 style="margin-top:28px">What you missed</h2><div class="rev">${run.wrong.map(w=>`<div><p><b>${esc(Q[w.qi][1])}</b></p><p class="y">You said: ${esc(w.pick)}</p><p class="c">Answer: ${esc(Q[w.qi][2][0])}</p><p>${esc(Q[w.qi][3])}</p></div>`).join("")}</div>`:""}
+ </div>`;
+}
+
+function drawNums(){
+ stage.innerHTML=`<section class="card"><h2>Key numbers to memorize</h2><p style="margin-top:0">Number questions are the easiest marks to lose. Cover the right side and test yourself.</p>
+ ${NUMS.map(([g,a])=>`<div class="grp">${esc(g)}</div><div class="nums">${a.map(([n,t])=>`<div class="num"><b>${esc(n)}</b><span>${esc(t)}</span></div>`).join("")}</div>`).join("")}</section>`;
+}
+
+function drawStudy(){
+ stage.innerHTML=`<div class="card"><h2>Study a chapter</h2><p style="margin-top:0">Go through every question in one chapter, in random order.</p>
+ <label for="chSel" style="display:block;font-weight:700;margin-bottom:6px">Chapter</label>
+ <select id="chSel">${Object.keys(CH).map(c=>`<option value="${c}" ${c==studyCh?"selected":""}>${c}. ${esc(CH[c])} (${idx.filter(i=>Q[i][0]==c).length} questions)</option>`).join("")}</select>
+ <div class="row"><button class="btn" id="goStudy">Start chapter</button></div></div>`;
+ run=null;
+}
+
+function drawMiss(){
+ const m=idx.filter(i=>S.q[i]&&S.q[i].last===0);
+ if(!m.length){stage.innerHTML=`<div class="card"><h2>My mistakes</h2><p>Nothing to retry. Questions you get wrong show up here until you answer them correctly.</p><div class="row"><button class="btn" data-go="test">Take a 30-question test</button></div></div>`;run=null;return}
+ start(shuf(m),"Retrying mistakes",false);
+}
+
+function setMode(m){
+ mode=m;
+ document.querySelectorAll("#modes button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===m));
+ if(m==="test")start(shuf(idx).slice(0,30),"Practice test",true);
+ else if(m==="study")drawStudy();
+ else if(m==="miss")drawMiss();
+ else{run=null;drawNums()}
+}
+
+document.getElementById("modes").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setMode(b.dataset.m)});
+stage.addEventListener("click",e=>{
+ const o=e.target.closest(".opt");if(o)return answer(+o.dataset.n);
+ const id=e.target.id;
+ if(id==="next"){run.i++;draw();window.scrollTo({top:stage.getBoundingClientRect().top+scrollY-16})}
+ else if(id==="again"){mode==="miss"?drawMiss():mode==="study"?start(shuf(idx.filter(i=>Q[i][0]==studyCh)),`Chapter ${studyCh}: ${CH[studyCh]}`,false):setMode("test")}
+ else if(id==="redo"){start(shuf(run.wrong.map(w=>w.qi)),"Retrying missed questions",false)}
+ else if(id==="goStudy"){studyCh=+document.getElementById("chSel").value;start(shuf(idx.filter(i=>Q[i][0]==studyCh)),`Chapter ${studyCh}: ${CH[studyCh]}`,false)}
+ else if(id==="quit"){mode==="study"?drawStudy():setMode("test")}
+ else if(e.target.dataset.go)setMode(e.target.dataset.go);
+});
+document.addEventListener("keydown",e=>{
+ if(e.target.tagName==="SELECT"||e.metaKey||e.ctrlKey||e.altKey)return;
+ if(/^[1-4]$/.test(e.key)&&run&&run.ans==null&&document.getElementById("o"+(e.key-1))){answer(+e.key-1)}
+ else if(e.key==="Enter"&&run&&run.ans!=null&&document.activeElement.id!=="next"){const n=document.getElementById("next");if(n&&!n.hidden){e.preventDefault();n.click()}}
+});
+
+stats();
+setMode("test");
+}
+</script>
+</body>
+</html>
