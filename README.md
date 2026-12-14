@@ -10,3 +10,14 @@ A single-page practice quiz for the Texas Class C knowledge (written) test, with
 Progress is saved in the browser (localStorage). No build step: the whole app is `index.html`.
 
 These are practice questions, not the official DPS test questions. Always check the current handbook.
+
+## Site structure
+
+| Path | Page |
+|---|---|
+| `/` | Interactive quiz, study guide and FAQ |
+| `/how-to-get-a-texas-drivers-license/` | Steps, documents, fees, road test |
+| `/texas-road-signs-test/` | Sign shapes, colors, signals, markings |
+| `/texas-drivers-license-test-questions-and-answers/` | All questions as static text (generated) |
+
+After editing questions in `index.html`, regenerate the Q&A page with `node scripts/build-qa.js`, and update `lastmod` in `sitemap.xml`.

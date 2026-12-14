@@ -1,0 +1,4 @@
+/scripts/*
+  X-Robots-Tag: noindex
+/*.png
+  Cache-Control: public, max-age=604800
